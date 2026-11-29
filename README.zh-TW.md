@@ -2,7 +2,7 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <strong>繁體中文</strong></p>
 <p align="center">
-  <a href="https://github.com/EazyLee30/spatial-dock-panel/releases/latest"><img src="https://img.shields.io/badge/version-0.2.0-brightgreen" alt="版本 0.2.0"></a>
+  <a href="https://github.com/EazyLee30/spatial-dock-panel/releases/latest"><img src="https://img.shields.io/github/v/release/EazyLee30/spatial-dock-panel?color=brightgreen&label=version" alt="最新版本"></a>
   <img src="https://img.shields.io/badge/desktop-macOS%20%7C%20Windows-blue" alt="桌面端：macOS 與 Windows">
   <img src="https://img.shields.io/badge/glasses-Rokid%20AIUI%20%C2%B7%203DoF-blueviolet" alt="眼鏡端：Rokid AIUI，3DoF">
   <img src="https://img.shields.io/badge/locales-EN%20%C2%B7%20%E7%AE%80%20%C2%B7%20%E7%B9%81-informational" alt="英文、簡體中文、繁體中文">
@@ -46,8 +46,8 @@ SpatialDock Panel 是 **空間擴充塢（SpatialDock）** 的電腦端控制面
 
 | 平台 | 檔案 |
 | --- | --- |
-| macOS 13+（Apple 晶片） | [`SpatialDock Panel_0.2.0_aarch64.dmg`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
-| Windows 10/11（x64） | [`SpatialDock Panel_0.2.0_x64-setup.exe`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
+| macOS 13+（Apple 晶片） | [`SpatialDock.Panel_0.2.1_aarch64.dmg`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
+| Windows 10/11（x64） | [`SpatialDock.Panel_0.2.1_x64-setup.exe`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
 
 **macOS：** 此版本未經 Apple 公證。第一次開啟時，在「應用程式」中按右鍵，選「打開」，再確認一次。
 **Windows：** 安裝程式沒有程式碼簽章。若 SmartScreen 出現警告，選「其他資訊 → 仍要執行」。
