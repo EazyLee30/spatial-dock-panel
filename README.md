@@ -2,11 +2,12 @@
 
 <p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 <p align="center">
-  <a href="https://github.com/EazyLee30/spatial-dock-panel/releases/latest"><img src="assets/badges/version.svg" alt="Version 0.1.0"></a>
-  <img src="assets/badges/platform.svg" alt="Desktop: macOS and Windows">
-  <img src="assets/badges/glasses.svg" alt="Glasses: Rokid AIUI, 3DoF">
-  <img src="assets/badges/locales.svg" alt="English, Simplified Chinese, Traditional Chinese">
-  <a href="LICENSE.md"><img src="assets/badges/license.svg" alt="Freeware"></a>
+  <a href="https://github.com/EazyLee30/spatial-dock-panel/releases/latest"><img src="https://img.shields.io/badge/version-0.2.0-brightgreen" alt="Version 0.2.0"></a>
+  <img src="https://img.shields.io/badge/desktop-macOS%20%7C%20Windows-blue" alt="Desktop: macOS and Windows">
+  <img src="https://img.shields.io/badge/glasses-Rokid%20AIUI%20%C2%B7%203DoF-blueviolet" alt="Glasses: Rokid AIUI, 3DoF">
+  <img src="https://img.shields.io/badge/locales-EN%20%C2%B7%20%E7%AE%80%20%C2%B7%20%E7%B9%81-informational" alt="English, Simplified Chinese, Traditional Chinese">
+  <a href="https://spatial-dock.eazylee.si/gallery"><img src="https://img.shields.io/badge/gallery-Community%20Hub-success" alt="Community Gallery"></a>
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-Freeware-lightgrey" alt="Freeware"></a>
 </p>
 
 # SpatialDock Panel
@@ -23,30 +24,30 @@ You arrange all of it here, on your Mac or PC. The glasses only draw what this p
 
 | Where | What goes there |
 | --- | --- |
-| **Straight ahead** | Nothing. The centre stays transparent so you can work on your real screen. |
-| **Left and right** | Any one screen each: todos, Codex, system status, a note, or a custom screen. |
-| **Top: left, centre, right** | Up to three more screens. You choose the content and size of each. |
+| **Straight ahead** | Nothing. The centre clear zone (`±20°` yaw, `-10° ~ +12°` pitch) stays transparent so your real screen is never blocked. |
+| **Around your head** | Place any number of screens freely inside the `±60°` yaw × `±30°` pitch field of view — todos, Codex, system status, notes, or custom widgets — with no rigid slot count or position cap. |
 | **Below** | The Stream Deck: real app icons on rounded keys. Look down, tap the temple, and your computer switches to that app. |
 
 Every screen is outline-only, drawn in green on black, so nothing on the glasses blocks your view.
 
 ### What you can do in the panel
 
-- **Drag screens into place.** Screens snap to a grid and stay inside their slot. Move a screen closer and it looks bigger; move it away and it gets smaller. A head-turn boost lets a 10° turn move the view up to 20°, so you turn less.
+- **Free-form spatial canvas & fixed-anchor resize.** Drag screens anywhere around the unobstructed centre zone with configurable grid snap (`2° / 4° / 8°`). Grab any corner (or pinch on trackpad) to resize around the opposite anchor, reset everything cleanly with **Reset to default**, or boost head tracking (`1.0× ~ 2.0×`) so a small turn reaches far edges.
+- **Dark mode & incremental OTA updates.** Follow system appearance or switch explicitly between Light and Dark mode. Automatic background checks detect updates and apply lightweight `qbsdiff` binary deltas plus differential UI assets instead of re-downloading full installers.
 - **Arrange the Deck.** Drag keys to reorder them, add pages, and choose real app icons or built-in ones. Changes reach the glasses as you make them.
 - **Write todos.** Tap one on the glasses and it breaks into sand and drifts away; the list below moves up.
 - **Send work to Codex.** Speak to the right-hand screen, then watch the task's progress and log on the glasses.
 - **Watch your computer.** The status screen shows a large clock, CPU with a 30-point sparkline, memory, battery and network.
 - **Weather and stocks.** Pick a city and a watchlist of up to eight symbols in Settings. The panel fetches them and the glasses draw them as Nothing-style dot-matrix widgets.
 - **See your AI limits.** The built-in **AI Limits** screen shows Codex and Claude Code 5-hour and weekly usage, with a countdown to each reset.
-- **Build and share screens.** Screen Studio builds custom screens from text, metrics, bars, sparklines, lists and icons, bound to local data or a JSON URL. Share one, or install screens others made from the [screen store](https://github.com/EazyLee30/spatial-dock-screens).
+- **Build and share screens.** Screen Studio builds custom screens from text, metrics, bars, sparklines, lists and icons, bound to local data or a JSON URL. Share custom screens or entire workspace templates on the [Community Gallery](https://spatial-dock.eazylee.si/gallery) or via the [screen store](https://github.com/EazyLee30/spatial-dock-screens).
 
 ### Download
 
 | Platform | File |
 | --- | --- |
-| macOS 13+ (Apple silicon) | [`SpatialDock Panel_0.1.0_aarch64.dmg`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
-| Windows 10/11 (x64) | [`SpatialDock Panel_0.1.0_x64-setup.exe`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
+| macOS 13+ (Apple silicon) | [`SpatialDock Panel_0.2.0_aarch64.dmg`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
+| Windows 10/11 (x64) | [`SpatialDock Panel_0.2.0_x64-setup.exe`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
 
 **macOS:** this build is not notarized. The first time you open it, right-click the app in Applications, choose **Open**, then confirm.
 **Windows:** the installer is not code-signed. If SmartScreen warns you, choose **More info → Run anyway**.
@@ -75,14 +76,48 @@ The panel runs on your computer and serves your glasses on your own network. It 
 
 - **Wireless pairing & cloud relay.** First-time 6-digit code pairing and fallback connections when LAN direct isn't reachable use the relay at `rokid-relay.eazylee.si` (only while glasses are connected; disable or override via `SPATIALDOCK_RELAY_URL`).
 - **Weather and stocks.** Open-Meteo for weather and Tencent Finance for quotes, on a timer, only while those screens are in your space.
-- **The screen store.** It loads the store index from GitHub when you open the store.
+- **The screen store & OTA updates.** Loads the store index from GitHub when opened, and checks `GitHub Releases (ota-latest)` for incremental app updates when enabled.
+- **Community Gallery.** Only contacted if you browse or submit templates/screens at [`spatial-dock.eazylee.si/gallery`](https://spatial-dock.eazylee.si/gallery).
 - **Custom screens with JSON URLs.** The panel fetches each URL on the screen's timer. When you install a shared screen, it lists every domain it will contact and asks first.
 
 API keys you add to a custom screen stay on your computer and are never included when you share it.
 
+### Build Widgets with Coding Agents (Skill for Codex & Claude Code)
+
+Prefer letting your AI coding agent design, validate, and push custom `.sdscreen` HUD cards straight into your glasses? Install the open **[`spatialdock-widget`](https://github.com/EazyLee30/spatial-dock-screens/tree/main/skills/spatialdock-widget)** skill:
+
+```bash
+# Install for Codex (~/.agents/skills) or Claude Code (~/.claude/skills)
+git clone --depth 1 https://github.com/EazyLee30/spatial-dock-screens.git /tmp/sd-screens
+cp -R /tmp/sd-screens/skills/spatialdock-widget ~/.agents/skills/spatialdock-widget
+cp -R /tmp/sd-screens/skills/spatialdock-widget ~/.claude/skills/spatialdock-widget
+```
+
+Then ask **Codex** or **Claude Code**:
+> *"Build a SpatialDock widget showing my GitHub PR queue + build status, validate it, preview it, and upload it to SpatialDock Panel."*
+
+The skill includes schema constraints (`<= 64` nodes, monochrome green tones, outline-only HUD legibility rules), `spatialdock_widget.py` for offline validation/preview, and direct `http://127.0.0.1:28420` panel upload.
+
+### Community Gallery & Awesome SpatialDock
+
+Visit **[spatial-dock.eazylee.si/gallery](https://spatial-dock.eazylee.si/gallery)** to browse, preview in monochrome AR HUD simulation, upload, and one-click install both **full Workspace Templates** (`.sdtemplate`) and **individual Screens** (`.sdscreen`)!
+
+#### Awesome SpatialDock
+
+| Item | Type | Highlights | Link |
+| --- | --- | --- | --- |
+| **Focus Dev Cockpit** | Workspace Template | Canonical unobstructed center (`±60°×±30°`), Todo + Codex + Deck + Status strip | [Browse in Gallery](https://spatial-dock.eazylee.si/gallery?tab=templates) |
+| **Dual-HUD Maker Desk** | Workspace Template | Wide peripheral Weather + System Glance + Top Agent Limits + Compact Deck | [Browse in Gallery](https://spatial-dock.eazylee.si/gallery?tab=templates) |
+| **Minimalist Deep Work** | Workspace Template | Ultra-clean single Todo wing + top Clock/CPU bar + lower App Deck | [Browse in Gallery](https://spatial-dock.eazylee.si/gallery?tab=templates) |
+| **`system-glance`** | Single Screen | Live clock, CPU % + 30-pt sparkline, RAM & RX/TX counters | [View Screen](https://github.com/EazyLee30/spatial-dock-screens/tree/main/screens/system-glance) |
+| **`todo-top3`** | Single Screen | Focused top-3 active tasks with clean priority truncation | [View Screen](https://github.com/EazyLee30/spatial-dock-screens/tree/main/screens/todo-top3) |
+| **`weather-strip`** | Single Screen | Open-Meteo current temperature & 6-hour trend sparkline | [View Screen](https://github.com/EazyLee30/spatial-dock-screens/tree/main/screens/weather-strip) |
+
+Have a great spatial workspace template or custom `.sdscreen` widget? Share it directly on [spatial-dock.eazylee.si/gallery](https://spatial-dock.eazylee.si/gallery) or open a PR on [spatial-dock-screens](https://github.com/EazyLee30/spatial-dock-screens)!
+
 ### Feedback
 
-Open an [issue](https://github.com/EazyLee30/spatial-dock-panel/issues) for bugs, ideas, or screens you'd like to see.
+Open an [issue](https://github.com/EazyLee30/spatial-dock-panel/issues) or share templates, ideas, and screens in the [Community Gallery](https://spatial-dock.eazylee.si/gallery).
 
 ### License
 
