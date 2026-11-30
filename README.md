@@ -5,7 +5,7 @@
   <a href="https://github.com/EazyLee30/spatial-dock-panel/releases/latest"><img src="https://img.shields.io/github/v/release/EazyLee30/spatial-dock-panel?color=brightgreen&label=version" alt="Latest Release"></a>
   <img src="https://img.shields.io/badge/desktop-macOS%20%7C%20Windows-blue" alt="Desktop: macOS and Windows">
   <img src="https://img.shields.io/badge/glasses-Rokid%20AIUI%20%C2%B7%203DoF-blueviolet" alt="Glasses: Rokid AIUI, 3DoF">
-  <img src="https://img.shields.io/badge/locales-EN%20%C2%B7%20%E7%AE%80%20%C2%B7%20%E7%B9%81-informational" alt="English, Simplified Chinese, Traditional Chinese">
+  <img src="https://img.shields.io/badge/locales-8%20Languages-informational" alt="8 Languages: EN, 简, 繁, JA, KO, ES, DE, FR">
   <a href="https://spatial-dock.eazylee.si/gallery"><img src="https://img.shields.io/badge/gallery-Community%20Hub-success" alt="Community Gallery"></a>
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-Freeware-lightgrey" alt="Freeware"></a>
 </p>
@@ -46,8 +46,8 @@ Every screen is outline-only, drawn in green on black, so nothing on the glasses
 
 | Platform | File |
 | --- | --- |
-| macOS 13+ (Apple silicon) | [`SpatialDock.Panel_0.2.1_aarch64.dmg`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
-| Windows 10/11 (x64) | [`SpatialDock.Panel_0.2.1_x64-setup.exe`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
+| macOS 13+ (Apple silicon) | [`SpatialDock.Panel_0.2.2_aarch64.dmg`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
+| Windows 10/11 (x64) | [`SpatialDock.Panel_0.2.2_x64-setup.exe`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
 
 **macOS:** this build is not notarized. The first time you open it, right-click the app in Applications, choose **Open**, then confirm.
 **Windows:** the installer is not code-signed. If SmartScreen warns you, choose **More info → Run anyway**.
