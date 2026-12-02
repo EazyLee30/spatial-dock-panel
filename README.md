@@ -42,23 +42,39 @@ Every screen is outline-only, drawn in green on black, so nothing on the glasses
 - **See your AI limits.** The built-in **AI Limits** screen shows Codex and Claude Code 5-hour and weekly usage, with a countdown to each reset.
 - **Build and share screens.** Screen Studio builds custom screens from text, metrics, bars, sparklines, lists and icons, bound to local data or a JSON URL. Share custom screens or entire workspace templates on the [Community Gallery](https://spatial-dock.eazylee.si/gallery) or via the [screen store](https://github.com/EazyLee30/spatial-dock-screens).
 
-### Download
+### Download or Try in Browser
 
-| Platform | File |
-| --- | --- |
-| macOS 13+ (Apple silicon) | [`SpatialDock.Panel_0.2.2_aarch64.dmg`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
-| Windows 10/11 (x64) | [`SpatialDock.Panel_0.2.2_x64-setup.exe`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
+> **No install / quick verification?** Open the **[Web Connect Console (spatial-dock.eazylee.si/connect)](https://spatial-dock.eazylee.si/connect)** in any browser, enter the 6-digit code shown on your glasses, and control SpatialDock live over the cloud relay — zero download, zero OS gatekeeper friction.
 
-**macOS:** this build is not notarized. The first time you open it, right-click the app in Applications, choose **Open**, then confirm.
-**Windows:** the installer is not code-signed. If SmartScreen warns you, choose **More info → Run anyway**.
+| Platform | File | Notes |
+| --- | --- | --- |
+| **macOS 13+ (Universal: Apple Silicon & Intel)** | [`SpatialDock.Panel_universal.dmg`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) | Native support for both M-series and Intel Macs; includes one-click quarantine fix helper |
+| **Windows 10/11 (x64 Installer)** | [`SpatialDock.Panel_x64-setup.exe`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) | Standard NSIS installer |
+| **Windows 10/11 (x64 Portable ZIP)** | [`SpatialDock.Panel_x64-portable.zip`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) | Unzip and run `SpatialDock Panel.exe` directly |
+
+**macOS recommended one-line install (no browser quarantine prompt):**
+
+```bash
+curl -fsSL https://spatial-dock.eazylee.si/install.sh | sh
+```
+
+**macOS manual `.dmg` first-launch note (macOS 15 Sequoia and later):**
+This freeware build is not Apple-notarized, and macOS 15+ removed the right-click → Open override. After dragging `SpatialDock Panel.app` into **Applications**, if macOS reports *"cannot be verified"* or *"is damaged"*, use either method once:
+1. **System Settings (GUI):** Click **Done** (not Move to Trash), then open **System Settings → Privacy & Security**, scroll down to `SpatialDock Panel`, and click **Open Anyway**.
+2. **Terminal (instant):**
+   ```bash
+   xattr -cr "/Applications/SpatialDock Panel.app" && open "/Applications/SpatialDock Panel.app"
+   ```
+
+**Windows:** the binaries are unsigned. If SmartScreen warns you, choose **More info → Run anyway** (or use the Portable ZIP).
 
 The glasses app, **空间扩展坞 (SpatialDock)**, is coming soon to the Rokid AIUI store.
 
 ### Getting started
 
 1. Install and open SpatialDock Panel. It stays in the menu bar (macOS) or the system tray (Windows) when you close the window, so the glasses stay connected.
-2. Open SpatialDock on your glasses. It shows a 6-digit code.
-3. Enter the code under **Settings → Pairing**.
+2. Open SpatialDock on your glasses. A **6-digit pairing code** appears automatically in the center of the view.
+3. Enter that 6-digit code directly in the **Connect Rokid Glasses** card at the top of the **Home** page and click **Pair Now** (or click the always-visible **Pair Glasses** button in the top toolbar, the bottom-left glasses status card, the tray menu, or press `⇧⌘P` / `Ctrl+Shift+P`).
 4. Open **Space** and drag screens where you want them.
 
 Pairing works wirelessly out of the box. After pairing, the glasses prefer a direct connection over your local network on port `28420` (or USB debugging) and automatically fall back to the cloud relay when needed.

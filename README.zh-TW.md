@@ -42,23 +42,39 @@ SpatialDock Panel 是 **空間擴充塢（SpatialDock）** 的電腦端控制面
 - **看 AI 額度。** 內建的「AI 額度」螢幕顯示 Codex 與 Claude Code 的 5 小時與每週用量，以及各自的重置倒數。
 - **自己做螢幕、分享螢幕。** 在 Screen Studio 裡用文字、數值、進度條、曲線、清單與圖示組成螢幕，綁定本機資料或 JSON 網址。做好後可發佈到[社群分享廣場](https://spatial-dock.eazylee.si/gallery)或[螢幕商店](https://github.com/EazyLee30/spatial-dock-screens)，支援整套空間範本與單塊螢幕分享。
 
-### 下載
+### 下載或免安裝體驗
 
-| 平台 | 檔案 |
-| --- | --- |
-| macOS 13+（Apple 晶片） | [`SpatialDock.Panel_0.2.2_aarch64.dmg`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
-| Windows 10/11（x64） | [`SpatialDock.Panel_0.2.2_x64-setup.exe`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) |
+> **不想裝軟體 / 快速驗證？** 直接開啟 **[網頁直連控制台 (spatial-dock.eazylee.si/connect)](https://spatial-dock.eazylee.si/connect)**，輸入眼鏡顯示的 6 位短碼即可透過雲端中繼即時控制眼鏡端，零安裝、無系統攔截。
 
-**macOS：** 此版本未經 Apple 公證。第一次開啟時，在「應用程式」中按右鍵，選「打開」，再確認一次。
-**Windows：** 安裝程式沒有程式碼簽章。若 SmartScreen 出現警告，選「其他資訊 → 仍要執行」。
+| 平台 | 檔案 | 說明 |
+| --- | --- | --- |
+| **macOS 13+（Apple Silicon 與 Intel 通用版）** | [`SpatialDock.Panel_universal.dmg`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) | 同時支援 M 系列與 Intel Mac；內建一鍵修復腳本 |
+| **Windows 10/11（x64 安裝版）** | [`SpatialDock.Panel_x64-setup.exe`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) | 標準安裝精靈 |
+| **Windows 10/11（x64 免安裝可攜版）** | [`SpatialDock.Panel_x64-portable.zip`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) | 解壓後直接雙擊 `SpatialDock Panel.exe` 執行 |
+
+**macOS 推薦一行安裝（自動略過瀏覽器隔離標記）：**
+
+```bash
+curl -fsSL https://spatial-dock.eazylee.si/install.sh | sh
+```
+
+**macOS 手動下載 `.dmg` 首次開啟說明（適用 macOS 15 Sequoia 以上）：**
+此免費版本未經 Apple 付費公證，且 macOS 15+ 已移除「右鍵 → 打開」。拖入「應用程式」後若提示 **「無法驗證開發者 / 已損毀，無法開啟」**，任選一種方式放行即可（僅首次需要）：
+1. **系統設定放行**：點「完成」（不要移至垃圾桶）→ 開啟 **系統設定 → 隱私權與安全性** → 下滑找到 `SpatialDock Panel` 點 **「強制打開」**。
+2. **終端機一行指令**：
+   ```bash
+   xattr -cr "/Applications/SpatialDock Panel.app" && open "/Applications/SpatialDock Panel.app"
+   ```
+
+**Windows 說明：** 安裝程式沒有程式碼簽章。若 SmartScreen 出現警告，選 **「其他資訊 → 仍要執行」**；亦可下載可攜版 `.zip` 解壓執行。
 
 眼鏡端應用程式「空間擴充塢」即將上架 Rokid AIUI 應用商店。
 
 ### 開始使用
 
 1. 安裝並開啟 SpatialDock Panel。關閉視窗後它會留在選單列（macOS）或系統匣（Windows），眼鏡保持連線。
-2. 在眼鏡上開啟「空間擴充塢」，畫面會顯示一組 6 位數短碼。
-3. 在控制端「設定 → 配對」輸入這組短碼。
+2. 在眼鏡上開啟「空間擴充塢」，畫面中央會自動顯示一組 **6 位數配對短碼**。
+3. 在控制端 **首頁頂部「連線 Rokid 眼鏡」卡片** 直接輸入這組短碼並按「立即配對」（亦可隨時點擊右上角 **「配對眼鏡」** 按鈕、左下角眼鏡狀態卡片、系統匣選單或按 `⇧⌘P` / `Ctrl+Shift+P`）。
 4. 開啟「空間」，把螢幕拖到你想要的位置。
 
 首次配對即可直接無線完成，無需傳輸線。配對後，同區域網路優先透過 `28420` 連接埠直連（亦支援 USB 偵錯）；跨網或經手機藍牙代理時，會自動切換雲端中繼。
