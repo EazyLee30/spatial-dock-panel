@@ -45,14 +45,18 @@ Every screen is outline-only, drawn in green on black, so nothing on the glasses
 ### Download or Try in Browser
 
 > **No install / quick verification?** Open the **[Web Connect Console (spatial-dock.eazylee.si/connect)](https://spatial-dock.eazylee.si/connect)** in any browser, enter the 6-digit code shown on your glasses, and control SpatialDock live over the cloud relay — zero download, zero OS gatekeeper friction.
+>
+> **Fast direct downloads (no GitHub required):** Visit **[spatial-dock.eazylee.si/download](https://spatial-dock.eazylee.si/download)** to auto-detect your OS and download directly from our edge mirror (SHA-256 checksums & setup guides included).
 
-| Platform | File | Notes |
+| Platform | Direct Download (Fast Edge Mirror) | Notes |
 | --- | --- | --- |
-| **macOS 13+ (Universal: Apple Silicon & Intel)** | [`SpatialDock.Panel_universal.dmg`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) | Native support for both M-series and Intel Macs; includes one-click quarantine fix helper |
-| **Windows 10/11 (x64 Installer)** | [`SpatialDock.Panel_x64-setup.exe`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) | Standard NSIS installer |
-| **Windows 10/11 (x64 Portable ZIP)** | [`SpatialDock.Panel_x64-portable.zip`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) | Unzip and run `SpatialDock Panel.exe` directly |
+| **macOS 13+ (Universal: Apple Silicon & Intel)** | [`SpatialDock.Panel_universal.dmg`](https://spatial-dock.eazylee.si/dl/macos) ([Download Page](https://spatial-dock.eazylee.si/download#macos)) | Native support for both M-series and Intel Macs; includes one-click quarantine fix helper |
+| **Windows 10/11 (x64 Installer)** | [`SpatialDock.Panel_x64-setup.exe`](https://spatial-dock.eazylee.si/dl/windows) ([Download Page](https://spatial-dock.eazylee.si/download#windows)) | Standard NSIS installer |
+| **Windows 10/11 (x64 Portable ZIP)** | [`SpatialDock.Panel_x64-portable.zip`](https://spatial-dock.eazylee.si/dl/windows-portable) ([Download Page](https://spatial-dock.eazylee.si/download#windows)) | Unzip and run `SpatialDock Panel.exe` directly |
 
-**macOS recommended one-line install (no browser quarantine prompt):**
+*(All release archives are also mirrored on [GitHub Releases](https://github.com/EazyLee30/spatial-dock-panel/releases/latest).)*
+
+**macOS recommended one-line install (downloads via edge mirror, no browser quarantine prompt):**
 
 ```bash
 curl -fsSL https://spatial-dock.eazylee.si/install.sh | sh

@@ -45,14 +45,18 @@ SpatialDock Panel 是 **空间扩展坞（SpatialDock）** 的电脑端控制面
 ### 下载或免安装体验
 
 > **不想装软件 / 仅快速验证？** 直接打开 **[网页直连控制台 (spatial-dock.eazylee.si/connect)](https://spatial-dock.eazylee.si/connect)**，输入眼镜上显示的 6 位短码即可通过云端中继实时控制眼镜端，零安装、无系统拦截。
+>
+> **国内高速直连下载（无需访问 GitHub）：** 前往 **[官网站内下载页 (spatial-dock.eazylee.si/download)](https://spatial-dock.eazylee.si/download)** 自动识别系统直接下载，附完整安装步骤与 SHA-256 校验值。
 
-| 平台 | 文件 | 说明 |
+| 平台 | 官网站内直连下载 | 说明 |
 | --- | --- | --- |
-| **macOS 13+（Apple Silicon & Intel 通用版）** | [`SpatialDock.Panel_universal.dmg`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) | 同时支持 M 系列与 Intel Mac；内置一键修复脚本 |
-| **Windows 10/11（x64 安装版）** | [`SpatialDock.Panel_x64-setup.exe`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) | 标准安装向导，自动创建桌面快捷方式 |
-| **Windows 10/11（x64 免安装便携版）** | [`SpatialDock.Panel_x64-portable.zip`](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) | 解压后直接双击 `SpatialDock Panel.exe` 运行 |
+| **macOS 13+（Apple Silicon & Intel 通用版）** | [`SpatialDock.Panel_universal.dmg`](https://spatial-dock.eazylee.si/dl/macos)（[下载页](https://spatial-dock.eazylee.si/download#macos)） | 同时支持 M 系列与 Intel Mac；内置一键修复脚本 |
+| **Windows 10/11（x64 安装版）** | [`SpatialDock.Panel_x64-setup.exe`](https://spatial-dock.eazylee.si/dl/windows)（[下载页](https://spatial-dock.eazylee.si/download#windows)） | 标准安装向导，自动创建桌面快捷方式 |
+| **Windows 10/11（x64 免安装便携版）** | [`SpatialDock.Panel_x64-portable.zip`](https://spatial-dock.eazylee.si/dl/windows-portable)（[下载页](https://spatial-dock.eazylee.si/download#windows)） | 解压后直接双击 `SpatialDock Panel.exe` 运行 |
 
-**macOS 推荐一行安装（无需手动解除系统拦截）：**
+*（所有版本同样同步发布于 [GitHub Releases](https://github.com/EazyLee30/spatial-dock-panel/releases/latest) 作为备选源。）*
+
+**macOS 推荐一行安装（优先走官网边缘直连，无需手动解除系统拦截）：**
 
 ```bash
 curl -fsSL https://spatial-dock.eazylee.si/install.sh | sh
